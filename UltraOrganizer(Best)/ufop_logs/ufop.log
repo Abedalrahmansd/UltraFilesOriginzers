@@ -1,0 +1,411 @@
+2025-12-13 20:09:43 | INFO     | ufop | === UltraFileOrganizer Pro v3.1 STARTED ===
+2025-12-13 20:09:43 | INFO     | ufop | Scan complete: 20 files, 0.00 B total
+2025-12-13 20:09:43 | INFO     | ufop | Dry-run preview generated
+2025-12-14 11:58:57 | INFO     | ufop | === UltraFileOrganizer Pro v3.1 STARTED ===
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing AvifImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing BlpImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing BmpImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing BufrStubImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing CurImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing DcxImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing DdsImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing EpsImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing FitsImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing FliImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing FpxImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Image: failed to import FpxImagePlugin: No module named 'olefile'
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing FtexImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing GbrImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing GifImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing GribStubImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing Hdf5StubImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing IcnsImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing IcoImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing ImImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing ImtImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing IptcImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing JpegImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing Jpeg2KImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing McIdasImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing MicImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Image: failed to import MicImagePlugin: No module named 'olefile'
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing MpegImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing MpoImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing MspImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing PalmImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing PcdImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing PcxImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing PdfImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing PixarImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing PngImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing PpmImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing PsdImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing QoiImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing SgiImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing SpiderImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing SunImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing TgaImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing TiffImagePlugin
+2025-12-14 11:58:57 | DEBUG    | PIL.Image | Importing WebPImagePlugin
+2025-12-14 11:58:58 | DEBUG    | PIL.Image | Importing WmfImagePlugin
+2025-12-14 11:58:58 | DEBUG    | PIL.Image | Importing XbmImagePlugin
+2025-12-14 11:58:58 | DEBUG    | PIL.Image | Importing XpmImagePlugin
+2025-12-14 11:58:58 | DEBUG    | PIL.Image | Importing XVThumbImagePlugin
+2025-12-14 11:58:58 | INFO     | ufop | Scan complete: 20 files, 0.00 B total
+2025-12-14 12:00:51 | INFO     | ufop | Scan complete: 96 files, 1.84 MB total
+2025-12-14 12:00:52 | INFO     | ufop | Found 48 duplicate files
+2025-12-14 12:00:52 | INFO     | ufop | Dry-run preview generated
+2025-12-14 12:01:56 | INFO     | ufop | Scan complete: 167 files, 7.19 MB total
+2025-12-14 12:01:58 | INFO     | ufop | Found 4 duplicate files
+2025-12-14 12:01:58 | INFO     | ufop | Dry-run preview generated
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'gAMA' 41 4
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'cHRM' 57 32
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'bKGD' 101 6
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | b'bKGD' 101 6 (unknown)
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 119 32768
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'tEXt' 118529 37
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'tEXt' 118578 37
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'sRGB' 41 1
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'pHYs' 54 9
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'iTXt' 75 345
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 432 469
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'zTXt' 41 3240
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'bKGD' 3293 6
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | b'bKGD' 3293 6 (unknown)
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'pHYs' 3311 9
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'tIME' 3332 7
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | b'tIME' 3332 7 (unknown)
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 3351 1925
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageWidth (256) - type: long (4) - value: b'\xc0\x00\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageLength (257) - type: long (4) - value: b'\xc0\x00\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: BitsPerSample (258) - type: short (3) Tag Location: 46 - Data Location: 110 - value: b'\x08\x00\x08\x00\x08\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: XResolution (282) - type: rational (5) Tag Location: 58 - Data Location: 116 - value: b',\x01\x00\x00\x01\x00\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: YResolution (283) - type: rational (5) Tag Location: 70 - Data Location: 124 - value: b',\x01\x00\x00\x01\x00\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ResolutionUnit (296) - type: short (3) - value: b'\x02\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 94 - Data Location: 132 - value: b'GIMP 2.10.8\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 106 - Data Location: 144 - value: b'2020:01:07 08:25:45\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'zTXt' 41 3717
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'bKGD' 3770 6
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | b'bKGD' 3770 6 (unknown)
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'pHYs' 3788 9
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'tIME' 3809 7
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | b'tIME' 3809 7 (unknown)
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 3828 4408
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageWidth (256) - type: long (4) - value: b'\x00\x02\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageLength (257) - type: long (4) - value: b'\x00\x02\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: BitsPerSample (258) - type: short (3) Tag Location: 46 - Data Location: 110 - value: b'\x08\x00\x08\x00\x08\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: XResolution (282) - type: rational (5) Tag Location: 58 - Data Location: 116 - value: b',\x01\x00\x00\x01\x00\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: YResolution (283) - type: rational (5) Tag Location: 70 - Data Location: 124 - value: b',\x01\x00\x00\x01\x00\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ResolutionUnit (296) - type: short (3) - value: b'\x02\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 94 - Data Location: 132 - value: b'GIMP 2.10.8\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 106 - Data Location: 144 - value: b'2020:01:07 08:26:38\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 41 5537
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 41 8192
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageWidth (256) - type: long (4) - value: b'\x00\x00\x05\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageLength (257) - type: long (4) - value: b'\x00\x00\x05\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00>'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: LightSource (37384) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageWidth (256) - type: long (4) - value: b'\x00\x00\x0b\xe8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Model (272) - type: string (2) Tag Location: 34 - Data Location: 122 - value: b'Infinix X670\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageLength (257) - type: long (4) - value: b'\x00\x00\x0f\xe0'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Make (271) - type: string (2) Tag Location: 58 - Data Location: 135 - value: b'INFINIX\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 70 - Data Location: 143 - value: b'MediaTek Camera Application\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageDescription (270) - type: string (2) - value: b'\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\xbf'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 118 - Data Location: 171 - value: b'2023:11:22 15:36:14\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifVersion (36864) - type: string (2) Tag Location: 205 - Data Location: 569 - value: b'0220\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureBiasValue (37380) - type: signed rational (10) Tag Location: 217 - Data Location: 574 - value: b'\xff\xff\xff\xec\x00\x00\x00\n'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureProgram (34850) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: MaxApertureValue (37381) - type: rational (5) Tag Location: 241 - Data Location: 582 - value: b'\x00\x00\x00\x00\x00\x00\x00d'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: BrightnessValue (37379) - type: signed rational (10) Tag Location: 253 - Data Location: 590 - value: b'\x00\x00\x00=\x00\x00\x00\n'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTimeOriginal (36867) - type: string (2) Tag Location: 265 - Data Location: 598 - value: b'2023:11:22 15:36:14\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FlashPixVersion (40960) - type: string (2) Tag Location: 277 - Data Location: 618 - value: b'0100\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubSecTimeOriginal (37521) - type: string (2) - value: b'943\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: WhiteBalance (41987) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: InteroperabilityIFD (40965) - type: long (4) - value: b'\x00\x00\x02\xc0'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: RecommendedExposureIndex (34866) - type: long (4) - value: b'\x00\x00\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureMode (41986) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureTime (33434) - type: rational (5) Tag Location: 349 - Data Location: 623 - value: b"\x00\x00\x01+\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36880) - type: string (2) Tag Location: 361 - Data Location: 631 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Flash (37385) - type: short (3) - value: b'\x00\x10'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubSec (37520) - type: string (2) - value: b'943\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FNumber (33437) - type: rational (5) Tag Location: 397 - Data Location: 638 - value: b"\x00\x00>\x80\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: UserComment (37510) - type: string (2) - value: b'0\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ISOSpeedRatings (34855) - type: short (3) - value: b'\x01x'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36882) - type: string (2) Tag Location: 433 - Data Location: 646 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FocalLengthIn35mmFilm (41989) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubsecTimeDigitized (37522) - type: string (2) - value: b'943\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DigitalZoomRatio (41988) - type: rational (5) Tag Location: 469 - Data Location: 653 - value: b"\x00\x00'\x10\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTimeDigitized (36868) - type: string (2) Tag Location: 481 - Data Location: 661 - value: b'2023:11:22 15:36:14\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ShutterSpeedValue (37377) - type: signed rational (10) Tag Location: 493 - Data Location: 681 - value: b'\x00\x00\x13\xb4\x00\x00\x03\xe8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: MeteringMode (37383) - type: short (3) - value: b'\x00\x02'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FocalLength (37386) - type: rational (5) Tag Location: 517 - Data Location: 689 - value: b'\x00\x00\x10\x0e\x00\x00\x03\xe8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SensitivityType (34864) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36881) - type: string (2) Tag Location: 541 - Data Location: 697 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SceneCaptureType (41990) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: LightSource (37384) - type: short (3) - value: b'\x00\xff'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageWidth (256) - type: long (4) - value: b'\x00\x00\x048'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageLength (257) - type: long (4) - value: b'\x00\x00\t`'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 46 - Data Location: 86 - value: <table: 40 bytes>
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\x92'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 82 - Data Location: 126 - value: b'2023:11:24 15:22:01\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTimeOriginal (36867) - type: string (2) Tag Location: 160 - Data Location: 200 - value: b'2023:11:24 15:22:01\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubSecTimeOriginal (37521) - type: string (2) - value: b'329\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36881) - type: string (2) Tag Location: 184 - Data Location: 220 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: LightSource (37384) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageWidth (256) - type: long (4) - value: b'\x00\x00\x0b\xe8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Model (272) - type: string (2) Tag Location: 34 - Data Location: 122 - value: b'Infinix X670\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageLength (257) - type: long (4) - value: b'\x00\x00\x0f\xe0'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Make (271) - type: string (2) Tag Location: 58 - Data Location: 135 - value: b'INFINIX\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 70 - Data Location: 143 - value: b'MediaTek Camera Application\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageDescription (270) - type: string (2) - value: b'\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\xbf'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 118 - Data Location: 171 - value: b'2023:11:22 15:36:14\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifVersion (36864) - type: string (2) Tag Location: 205 - Data Location: 569 - value: b'0220\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureBiasValue (37380) - type: signed rational (10) Tag Location: 217 - Data Location: 574 - value: b'\xff\xff\xff\xec\x00\x00\x00\n'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureProgram (34850) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: MaxApertureValue (37381) - type: rational (5) Tag Location: 241 - Data Location: 582 - value: b'\x00\x00\x00\x00\x00\x00\x00d'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: BrightnessValue (37379) - type: signed rational (10) Tag Location: 253 - Data Location: 590 - value: b'\x00\x00\x00=\x00\x00\x00\n'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTimeOriginal (36867) - type: string (2) Tag Location: 265 - Data Location: 598 - value: b'2023:11:22 15:36:14\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FlashPixVersion (40960) - type: string (2) Tag Location: 277 - Data Location: 618 - value: b'0100\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubSecTimeOriginal (37521) - type: string (2) - value: b'943\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: WhiteBalance (41987) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: InteroperabilityIFD (40965) - type: long (4) - value: b'\x00\x00\x02\xc0'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: RecommendedExposureIndex (34866) - type: long (4) - value: b'\x00\x00\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureMode (41986) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureTime (33434) - type: rational (5) Tag Location: 349 - Data Location: 623 - value: b"\x00\x00\x01+\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36880) - type: string (2) Tag Location: 361 - Data Location: 631 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Flash (37385) - type: short (3) - value: b'\x00\x10'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubSec (37520) - type: string (2) - value: b'943\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FNumber (33437) - type: rational (5) Tag Location: 397 - Data Location: 638 - value: b"\x00\x00>\x80\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: UserComment (37510) - type: string (2) - value: b'0\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ISOSpeedRatings (34855) - type: short (3) - value: b'\x01x'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36882) - type: string (2) Tag Location: 433 - Data Location: 646 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FocalLengthIn35mmFilm (41989) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubsecTimeDigitized (37522) - type: string (2) - value: b'943\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DigitalZoomRatio (41988) - type: rational (5) Tag Location: 469 - Data Location: 653 - value: b"\x00\x00'\x10\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTimeDigitized (36868) - type: string (2) Tag Location: 481 - Data Location: 661 - value: b'2023:11:22 15:36:14\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ShutterSpeedValue (37377) - type: signed rational (10) Tag Location: 493 - Data Location: 681 - value: b'\x00\x00\x13\xb4\x00\x00\x03\xe8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: MeteringMode (37383) - type: short (3) - value: b'\x00\x02'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FocalLength (37386) - type: rational (5) Tag Location: 517 - Data Location: 689 - value: b'\x00\x00\x10\x0e\x00\x00\x03\xe8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SensitivityType (34864) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36881) - type: string (2) Tag Location: 541 - Data Location: 697 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SceneCaptureType (41990) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: LightSource (37384) - type: short (3) - value: b'\x00\xff'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageWidth (256) - type: long (4) - value: b'\x00\x00\x048'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageLength (257) - type: long (4) - value: b'\x00\x00\x0ce'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 46 - Data Location: 86 - value: <table: 40 bytes>
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\x92'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 82 - Data Location: 126 - value: b'2023:11:26 18:51:46\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTimeOriginal (36867) - type: string (2) Tag Location: 160 - Data Location: 200 - value: b'2023:11:26 18:51:46\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubSecTimeOriginal (37521) - type: string (2) - value: b'642\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36881) - type: string (2) Tag Location: 184 - Data Location: 220 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: LightSource (37384) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageWidth (256) - type: long (4) - value: b'\x00\x00\x05\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageLength (257) - type: long (4) - value: b'\x00\x00\x05\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00>'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: LightSource (37384) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageWidth (256) - type: long (4) - value: b'\x00\x00\x0b\xe8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Model (272) - type: string (2) Tag Location: 34 - Data Location: 122 - value: b'Infinix X670\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageLength (257) - type: long (4) - value: b'\x00\x00\x0f\xe0'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Make (271) - type: string (2) Tag Location: 58 - Data Location: 135 - value: b'INFINIX\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 70 - Data Location: 143 - value: b'MediaTek Camera Application\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageDescription (270) - type: string (2) - value: b'\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\xbf'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 118 - Data Location: 171 - value: b'2023:11:22 15:36:14\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifVersion (36864) - type: string (2) Tag Location: 205 - Data Location: 569 - value: b'0220\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureBiasValue (37380) - type: signed rational (10) Tag Location: 217 - Data Location: 574 - value: b'\xff\xff\xff\xec\x00\x00\x00\n'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureProgram (34850) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: MaxApertureValue (37381) - type: rational (5) Tag Location: 241 - Data Location: 582 - value: b'\x00\x00\x00\x00\x00\x00\x00d'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: BrightnessValue (37379) - type: signed rational (10) Tag Location: 253 - Data Location: 590 - value: b'\x00\x00\x00=\x00\x00\x00\n'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTimeOriginal (36867) - type: string (2) Tag Location: 265 - Data Location: 598 - value: b'2023:11:22 15:36:14\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FlashPixVersion (40960) - type: string (2) Tag Location: 277 - Data Location: 618 - value: b'0100\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubSecTimeOriginal (37521) - type: string (2) - value: b'943\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: WhiteBalance (41987) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: InteroperabilityIFD (40965) - type: long (4) - value: b'\x00\x00\x02\xc0'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: RecommendedExposureIndex (34866) - type: long (4) - value: b'\x00\x00\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureMode (41986) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExposureTime (33434) - type: rational (5) Tag Location: 349 - Data Location: 623 - value: b"\x00\x00\x01+\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36880) - type: string (2) Tag Location: 361 - Data Location: 631 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Flash (37385) - type: short (3) - value: b'\x00\x10'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubSec (37520) - type: string (2) - value: b'943\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FNumber (33437) - type: rational (5) Tag Location: 397 - Data Location: 638 - value: b"\x00\x00>\x80\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: UserComment (37510) - type: string (2) - value: b'0\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ISOSpeedRatings (34855) - type: short (3) - value: b'\x01x'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36882) - type: string (2) Tag Location: 433 - Data Location: 646 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FocalLengthIn35mmFilm (41989) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubsecTimeDigitized (37522) - type: string (2) - value: b'943\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DigitalZoomRatio (41988) - type: rational (5) Tag Location: 469 - Data Location: 653 - value: b"\x00\x00'\x10\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTimeDigitized (36868) - type: string (2) Tag Location: 481 - Data Location: 661 - value: b'2023:11:22 15:36:14\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ShutterSpeedValue (37377) - type: signed rational (10) Tag Location: 493 - Data Location: 681 - value: b'\x00\x00\x13\xb4\x00\x00\x03\xe8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: MeteringMode (37383) - type: short (3) - value: b'\x00\x02'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: FocalLength (37386) - type: rational (5) Tag Location: 517 - Data Location: 689 - value: b'\x00\x00\x10\x0e\x00\x00\x03\xe8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SensitivityType (34864) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36881) - type: string (2) Tag Location: 541 - Data Location: 697 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SceneCaptureType (41990) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: LightSource (37384) - type: short (3) - value: b'\x00\xff'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageWidth (256) - type: long (4) - value: b'\x00\x00\x048'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageLength (257) - type: long (4) - value: b'\x00\x00\x0ce'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 46 - Data Location: 86 - value: <table: 40 bytes>
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\x92'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 82 - Data Location: 126 - value: b'2023:11:26 18:51:46\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTimeOriginal (36867) - type: string (2) Tag Location: 160 - Data Location: 200 - value: b'2023:11:26 18:51:46\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SubSecTimeOriginal (37521) - type: string (2) - value: b'642\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: unknown (36881) - type: string (2) Tag Location: 184 - Data Location: 220 - value: b'+02:00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: LightSource (37384) - type: short (3) - value: b'\x00\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x01'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: XResolution (282) - type: rational (5) Tag Location: 34 - Data Location: 98 - value: b"\x00\n\xfc\x80\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: YResolution (283) - type: rational (5) Tag Location: 46 - Data Location: 106 - value: b"\x00\n\xfc\x80\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ResolutionUnit (296) - type: short (3) - value: b'\x00\x03'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 70 - Data Location: 114 - value: b'Adobe Photoshop 22.1 (Windows)\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 82 - Data Location: 145 - value: b'2024:01:31 15:18:11\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\xa8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ColorSpace (40961) - type: short (3) - value: b'\x00\x01'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: PixelXDimension (40962) - type: long (4) - value: b'\x00\x00\x048'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: PixelYDimension (40963) - type: long (4) - value: b'\x00\x00\x048'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x01'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: XResolution (282) - type: rational (5) Tag Location: 34 - Data Location: 98 - value: b"\x00\n\xfc\x80\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: YResolution (283) - type: rational (5) Tag Location: 46 - Data Location: 106 - value: b"\x00\n\xfc\x80\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ResolutionUnit (296) - type: short (3) - value: b'\x00\x03'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 70 - Data Location: 114 - value: b'Adobe Photoshop 22.1 (Windows)\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 82 - Data Location: 145 - value: b'2024:01:31 15:15:01\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\xa8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ColorSpace (40961) - type: short (3) - value: b'\x00\x01'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: PixelXDimension (40962) - type: long (4) - value: b'\x00\x00\x048'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: PixelYDimension (40963) - type: long (4) - value: b'\x00\x00\x048'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x01'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: XResolution (282) - type: rational (5) Tag Location: 34 - Data Location: 98 - value: b"\x00\n\xfc\x80\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: YResolution (283) - type: rational (5) Tag Location: 46 - Data Location: 106 - value: b"\x00\n\xfc\x80\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ResolutionUnit (296) - type: short (3) - value: b'\x00\x03'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 70 - Data Location: 114 - value: b'Adobe Photoshop 22.1 (Windows)\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 82 - Data Location: 145 - value: b'2024:01:31 15:16:43\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\xa8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ColorSpace (40961) - type: short (3) - value: b'\x00\x01'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: PixelXDimension (40962) - type: long (4) - value: b'\x00\x00\x048'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: PixelYDimension (40963) - type: long (4) - value: b'\x00\x00\x048'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x01'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: XResolution (282) - type: rational (5) Tag Location: 34 - Data Location: 98 - value: b"\x00-\xc6\xc0\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: YResolution (283) - type: rational (5) Tag Location: 46 - Data Location: 106 - value: b"\x00-\xc6\xc0\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ResolutionUnit (296) - type: short (3) - value: b'\x00\x02'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 70 - Data Location: 114 - value: b'Adobe Photoshop 22.1 (Windows)\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 82 - Data Location: 145 - value: b'2023:11:13 11:49:48\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\xa8'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ColorSpace (40961) - type: short (3) - value: b'\x00\x01'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: PixelXDimension (40962) - type: long (4) - value: b'\x00\x00\t\xb0'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: PixelYDimension (40963) - type: long (4) - value: b'\x00\x00\r\xb4'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageWidth (256) - type: short (3) - value: b'\x07\x80'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ImageLength (257) - type: short (3) - value: b'\x04\xb0'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: BitsPerSample (258) - type: short (3) Tag Location: 46 - Data Location: 158 - value: b'\x00\x08\x00\x08\x00\x08'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: PhotometricInterpretation (262) - type: short (3) - value: b'\x00\x02'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x01'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: SamplesPerPixel (277) - type: short (3) - value: b'\x00\x03'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: XResolution (282) - type: rational (5) Tag Location: 94 - Data Location: 164 - value: b"\x00\x0fB@\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: YResolution (283) - type: rational (5) Tag Location: 106 - Data Location: 172 - value: b"\x00\x0fB@\x00\x00'\x10"
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ResolutionUnit (296) - type: short (3) - value: b'\x00\x02'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: Software (305) - type: string (2) Tag Location: 130 - Data Location: 180 - value: b'Adobe Photoshop CS5 Windows\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: DateTime (306) - type: string (2) Tag Location: 142 - Data Location: 208 - value: b'2013:04:14 01:25:05\x00'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\xe4'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ExifVersion (36864) - type: undefined (7) - value: b'0221'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: ColorSpace (40961) - type: short (3) - value: b'\xff\xff'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: PixelXDimension (40962) - type: long (4) - value: b'\x00\x00\x1b\x10'
+2025-12-14 12:02:25 | DEBUG    | PIL.TiffImagePlugin | tag: PixelYDimension (40963) - type: long (4) - value: b'\x00\x00\x10\xe9'
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'sRGB' 41 1
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 54 8192
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'gAMA' 41 4
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'cHRM' 57 32
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'iTXt' 101 345
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 458 16384
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'pHYs' 41 9
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'iTXt' 62 2224
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 2298 182067
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'sRGB' 41 1
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 54 8192
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 41 65536
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 41 65536
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 41 8192
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 41 8192
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'pHYs' 41 9
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 62 57079
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'pHYs' 41 9
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'iTXt' 62 2224
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 2298 182067
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'sRGB' 41 1
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 54 8192
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'pHYs' 41 9
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'sRGB' 62 1
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'gAMA' 75 4
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 91 480318
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'sRGB' 41 1
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'gAMA' 54 4
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'pHYs' 70 9
+2025-12-14 12:02:25 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 91 65445
+2025-12-14 12:02:25 | INFO     | ufop | Scan complete: 127 files, 29.65 GB total
+2025-12-14 12:03:49 | INFO     | ufop | Found 5 duplicate files
+2025-12-14 12:03:49 | INFO     | ufop | Dry-run preview generated
+2025-12-14 13:58:53 | INFO     | ufop | === UltraFileOrganizer Pro v3.1 STARTED ===
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 41 4096
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 1294086 6
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'cHRM' 41 32
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'bKGD' 85 6
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | b'bKGD' 85 6 (unknown)
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'orNT' 103 1
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | b'orNT' 103 1 (unknown)
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'tEXt' 116 37
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'tEXt' 165 37
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'tEXt' 214 40
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'eXIf' 266 90
+2025-12-14 13:58:53 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 368 32768
+2025-12-14 13:58:53 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x01'
+2025-12-14 13:58:53 | DEBUG    | PIL.TiffImagePlugin | tag: XResolution (282) - type: rational (5) Tag Location: 34 - Data Location: 74 - value: b'\x00\x00\x00H\x00\x00\x00\x01'
+2025-12-14 13:58:53 | DEBUG    | PIL.TiffImagePlugin | tag: YResolution (283) - type: rational (5) Tag Location: 46 - Data Location: 82 - value: b'\x00\x00\x00H\x00\x00\x00\x01'
+2025-12-14 13:58:53 | DEBUG    | PIL.TiffImagePlugin | tag: ResolutionUnit (296) - type: short (3) - value: b'\x00\x02'
+2025-12-14 13:58:53 | DEBUG    | PIL.TiffImagePlugin | tag: YCbCrPositioning (531) - type: short (3) - value: b'\x00\x01'
+2025-12-14 13:58:53 | INFO     | ufop | Scan complete: 40 files, 1.40 GB total
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'cHRM' 41 32
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'bKGD' 85 6
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | b'bKGD' 85 6 (unknown)
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'orNT' 103 1
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | b'orNT' 103 1 (unknown)
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'tEXt' 116 37
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'tEXt' 165 37
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'tEXt' 214 40
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'eXIf' 266 90
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 368 32768
+2025-12-14 14:07:46 | DEBUG    | PIL.TiffImagePlugin | tag: Orientation (274) - type: short (3) - value: b'\x00\x01'
+2025-12-14 14:07:46 | DEBUG    | PIL.TiffImagePlugin | tag: XResolution (282) - type: rational (5) Tag Location: 34 - Data Location: 74 - value: b'\x00\x00\x00H\x00\x00\x00\x01'
+2025-12-14 14:07:46 | DEBUG    | PIL.TiffImagePlugin | tag: YResolution (283) - type: rational (5) Tag Location: 46 - Data Location: 82 - value: b'\x00\x00\x00H\x00\x00\x00\x01'
+2025-12-14 14:07:46 | DEBUG    | PIL.TiffImagePlugin | tag: ResolutionUnit (296) - type: short (3) - value: b'\x00\x02'
+2025-12-14 14:07:46 | DEBUG    | PIL.TiffImagePlugin | tag: YCbCrPositioning (531) - type: short (3) - value: b'\x00\x01'
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'IHDR' 16 13
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 41 4096
+2025-12-14 14:07:46 | DEBUG    | PIL.PngImagePlugin | STREAM b'IDAT' 1294086 6

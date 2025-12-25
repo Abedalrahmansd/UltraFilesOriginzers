@@ -1,0 +1,96 @@
+# UltraFileOrganizer Pro MAX++ Configuration
+version: "1.0"
+
+app:
+  name: "UltraFileOrganizer Pro MAX++"
+  version: "5.0"
+  default_strategy: "smart"
+  log_level: "INFO"
+  enable_telemetry: false
+
+safety:
+  dry_run_default: true
+  allow_delete: false
+  protected_paths:
+    - "C:/Windows"
+    - "C:/Program Files"
+    - "C:/Program Files (x86)"
+    - "C:/ProgramData"
+  backup:
+    enabled: true
+    location: "~/.ultra/backups"
+    retention_days: 30
+
+organization:
+  strategies:
+    smart:
+      enabled: true
+      use_date_folders: true
+      use_categories: true
+    type:
+      enabled: true
+      categories:
+        images:
+          - .jpg
+          - .jpeg
+          - .png
+          - .gif
+          - .bmp
+          - .tiff
+          - .webp
+        documents:
+          - .pdf
+          - .doc
+          - .docx
+          - .txt
+          - .rtf
+          - .odt
+          - .xls
+          - .xlsx
+          - .ppt
+          - .pptx
+        media:
+          - .mp3
+          - .mp4
+          - .avi
+          - .mkv
+          - .mov
+          - .wav
+          - .flac
+        archives:
+          - .zip
+          - .rar
+          - .7z
+          - .tar
+          - .gz
+        code:
+          - .py
+          - .js
+          - .html
+          - .css
+          - .java
+          - .cpp
+          - .c
+          - .php
+          - .json
+          - .xml
+
+performance:
+  max_workers: 4
+  scan_depth_limit: 10
+  hash_chunk_size_kb: 1024
+
+plugins:
+  enabled: []
+  auto_update: false
+
+user:
+  name: ""
+  workspace: "~/Organized"
+  favorite_strategies:
+    - "smart"
+    - "type"
+  ignored_patterns:
+    - ".*"  # Hidden files
+    - "desktop.ini"
+    - "thumbs.db"

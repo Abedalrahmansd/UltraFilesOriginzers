@@ -1,0 +1,6 @@
+2025-12-13 18:51:22,305 - INFO - SmartFileOrganizer Tool started
+2025-12-13 18:51:25,101 - INFO - Starting file organization...
+2025-12-13 18:51:25,149 - INFO - Summary written to .\test_folder_1\organization_summary.txt
+2025-12-13 18:51:25,149 - INFO - Undo info saved to .\test_folder_1\.undo.json
+2025-12-13 18:51:25,150 - INFO - File organization complete.
+2025-12-13 18:51:25,151 - INFO - Logs saved to D:\PythonProjects\SmartFileOrganizer\logs\SmartFileOrganizer_20251213_185122.log

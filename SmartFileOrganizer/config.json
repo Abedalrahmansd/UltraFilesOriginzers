@@ -1,0 +1,26 @@
+{
+  "categories": {
+    "custom": ["custom1", "custom2"],
+    "backup": ["bak", "backup"]
+  },
+  "options": {
+    "min_files_for_scan": 3,
+    "similarity_threshold": 0.6,
+    "max_scan_results": 20,
+    "max_search_results": 20,
+    "scan_depth_limit": 3,
+    "log_level": "INFO",
+    "test_env_dirs": 3,
+    "test_env_files_per_dir": 15,
+    "enable_colors": true,
+    "advanced_depth": 3,
+    "default_advanced": false
+  },
+  "test_tool": {
+    "script": "make_random_files.py",
+    "default_num_files": 20,
+    "default_file_size": 0,
+    "recursive": false,
+    "depth": 2
+  }
+}
